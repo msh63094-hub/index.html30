@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #11111f;
+    color: white;
+    line-height: 1.6;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #1a1a2e;
+    padding: 15px 40px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #4ade80;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+.nav-links a:hover {
+    color: #4ade80;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 5px;
+    display: inline-block;
+}
+
+.btn-main {
+    background-color: #4ade80;
+    color: black;
+}
+
+.btn-second {
+    background-color: #333;
+    color: white;
+}
+
+.features {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.features h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #1a1a2e;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.reviews {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.reviews-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.review-card {
+    background-color: #1a1a2e;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    text-align: right;
+}
+
+.review-card h4 {
+    margin-top: 15px;
+}
+
+.review-card span {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.footer {
+    background-color: #0a0a15;
+    padding: 40px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.footer-grid a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-grid h3 {
+    margin-bottom: 15px;
+}
+
+.copy {
+    text-align: center;
+    margin-top: 30px;
+    color: #888;
+}
